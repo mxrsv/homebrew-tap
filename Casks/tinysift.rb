@@ -1,6 +1,6 @@
 cask "tinysift" do
-  version "0.16.4"
-  sha256 "11aeef508d51d2b3a6a614216e04b3f8eac8d87142ab0dea1233c912010e60c6"
+  version "0.17.0"
+  sha256 "e265f961c91684410e082fc8a9d1debcd6490c1235d8cb5f7482ade9a3fc9591"
 
   url "https://github.com/mxrsv/tinysift/releases/download/app-v#{version}/TinySift-#{version}.dmg"
   name "TinySift"
