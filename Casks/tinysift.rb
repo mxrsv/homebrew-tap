@@ -1,6 +1,6 @@
 cask "tinysift" do
-  version "0.17.0"
-  sha256 "e265f961c91684410e082fc8a9d1debcd6490c1235d8cb5f7482ade9a3fc9591"
+  version "0.17.1"
+  sha256 "c719f0ae5e35927964f1a27749b9ef22173c3abd4d49eb01dd416cf7452de259"
 
   url "https://github.com/mxrsv/tinysift/releases/download/app-v#{version}/TinySift-#{version}.dmg"
   name "TinySift"
@@ -13,7 +13,6 @@ cask "tinysift" do
   end
 
   auto_updates true
-  depends_on arch: :arm64
   depends_on macos: :sonoma
 
   app "TinySift.app"
