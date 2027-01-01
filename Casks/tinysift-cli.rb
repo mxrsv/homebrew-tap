@@ -1,6 +1,6 @@
 cask "tinysift-cli" do
-  version "0.2.0"
-  sha256 "4ab4c6a4003884ae55a839f3ac90ef7a1b1b92da101ec749c5f44bb1c533a541"
+  version "0.3.0"
+  sha256 "1b8698b333274a7e25756c5e1039d0e6aadef16ce4b038131bbbbf7257e642b2"
 
   url "https://github.com/mxrsv/tinysift/releases/download/cli-v#{version}/tinysift-#{version}-aarch64-apple-darwin.tar.gz"
   name "TinySift CLI"
